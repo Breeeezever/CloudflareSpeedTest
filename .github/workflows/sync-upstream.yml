@@ -2,7 +2,7 @@ name: Sync upstream (anchored)
 
 on:
   schedule:
-    - cron: "53 15 * * *"
+    - cron: "53 15 * * 3"
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
       UPSTREAM: "XIU2/CloudflareSpeedTest"
       UPSTREAM_BRANCH: "master"
       FORK_BRANCH: "master"
-      BIWEEKLY: "false"
+      BIWEEKLY: "true"
       SNAPSHOT_BASE: ""
     steps:
       - name: Sync and verify the default branch
